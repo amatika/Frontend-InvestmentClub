@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Investment Membership</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #e5e5e5;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .main-card {
+            background: linear-gradient(180deg, #4b4b4b, #2e2e2e);
+            border-radius: 20px;
+            padding: 25px;
+            color: white;
+        }
+
+        .highlight-border {
+            border: 2px solid #f5c84c;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        .leader-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(0,0,0,0.1);
+        }
+
+        .leader-card {
+            border-radius: 15px;
+            padding: 15px;
+            font-weight: 500;
+            transition: transform 0.2s ease;
+        }
+
+        .leader-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .bg-soft-pink { background: #f4d6d8; }
+        .bg-soft-green { background: #d9e8c3; }
+        .bg-soft-yellow { background: #f2e1c2; }
+        .bg-soft-rose { background: #f3d1d6; }
+
+        .section-dark {
+            background: linear-gradient(180deg, #4b4b4b, #2e2e2e);
+            color: white;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        .gold-title {
+            color: #f5c84c;
+            font-weight: bold;
+        }
+
+        .membership-header {
+            cursor: pointer;
+            border-radius: 12px 12px 0 0;
+            padding: 15px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .foundation-header {
+            background: linear-gradient(90deg, #d4a017, #b8860b);
+            color: white;
+        }
+
+        .economy-header {
+            background: linear-gradient(90deg, #8faec9, #6e8fa8);
+            color: white;
+        }
+
+        .membership-body {
+            background: #3c3c3c;
+            color: white;
+            padding: 20px;
+            border-radius: 0 0 12px 12px;
+            display: none;
+        }
+
+        .footer-btn {
+            background-color: #f5c84c;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .leader-card h3 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="#">Investment Club</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Membership</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Profile</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-4">
+
+    <!-- MAIN CARD -->
+    <div class="main-card">
+
+        <div class="highlight-border mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-2 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle img-fluid" width="80">
+                </div>
+                <div class="col-md-10">
+                    <h3>Michael</h3>
+                    <p class="mb-0">You've officially joined your first investment knowledge club!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEADERBOARD -->
+        <div class="row g-3">
+
+            <!-- Card 1 -->
+            <div class="col-6">
+                <div class="leader-card bg-soft-pink p-3">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg"
+                            class="leader-img me-3" alt="Benard">
+                        <p class="mb-0 fw-semibold text-dark">Benard Makodingo</p>
+                    </div>
+                    <h3 class="text-center mb-0 text-dark">350</h3>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-6">
+                <div class="leader-card bg-soft-green p-3">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://randomuser.me/api/portraits/men/12.jpg"
+                            class="leader-img me-3" alt="KigSmall">
+                        <p class="mb-0 fw-semibold text-dark">KigSmall Foot</p>
+                    </div>
+                    <h3 class="text-center mb-0 text-dark">225</h3>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-6">
+                <div class="leader-card bg-soft-yellow p-3">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://randomuser.me/api/portraits/women/22.jpg"
+                            class="leader-img me-3" alt="Caroline">
+                        <p class="mb-0 fw-semibold text-dark">Caroline Likhoi</p>
+                    </div>
+                    <h3 class="text-center mb-0 text-dark">117</h3>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-6">
+                <div class="leader-card bg-soft-rose p-3">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                            class="leader-img me-3" alt="Caroline">
+                        <p class="mb-0 fw-semibold text-dark">Caroline Likhoi</p>
+                    </div>
+                    <h3 class="text-center mb-0 text-dark">321</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RECOMMENDATION SECTION -->
+    <div class="section-dark my-4">
+        <h4 class="gold-title">Now let's make you great!</h4>
+        <p>
+            You have shown us where you are doing well and where we can support you to be great!
+            From your profile, we recommend these memberships. Pick one that fits you best.
+        </p>
+    </div>
+
+    <!-- FOUNDATION MEMBERSHIP -->
+    <div class="mb-3">
+        <div class="membership-header foundation-header" onclick="toggleMembership('foundationBody', this)">
+            FOUNDATION MEMBERSHIP
+            <span>−</span>
+        </div>
+        <div class="membership-body" id="foundationBody" style="display:block;">
+            We invest for you in shares and in the Manas-X global fund.
+            Service is free online with your personal representative,
+            but office service may incur extra charges.
+            <div class="mt-3">
+                <button class="btn footer-btn" data-bs-toggle="modal" data-bs-target="#joinModal">
+                    Join Foundation
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ECONOMY MEMBERSHIP -->
+    <div class="mb-3">
+        <div class="membership-header economy-header" onclick="toggleMembership('economyBody', this)">
+            ECONOMY MEMBERSHIP
+            <span>+</span>
+        </div>
+        <div class="membership-body" id="economyBody">
+            We invest your money for you at a guaranteed rate
+            with the Manas-X global fund. Service is free online with
+            your representative.
+            <div class="mt-3">
+                <button class="btn footer-btn" data-bs-toggle="modal" data-bs-target="#joinModal">
+                    Join Economy
+                </button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="joinModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Join Membership</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="joinForm">
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="fullName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <button type="submit" class="btn btn-dark w-100">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function toggleMembership(id, element) {
+        const body = document.getElementById(id);
+        const icon = element.querySelector("span");
+
+        if (body.style.display === "none" || body.style.display === "") {
+            body.style.display = "block";
+            icon.textContent = "−";
+        } else {
+            body.style.display = "none";
+            icon.textContent = "+";
+        }
+    }
+
+    document.getElementById("joinForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("fullName").value.trim();
+        const email = document.getElementById("email").value.trim();
+
+        if (name === "" || email === "") {
+            alert("Please fill in all fields.");
+            return;
+        }
+
+        alert("Membership request submitted successfully!");
+        const modal = bootstrap.Modal.getInstance(document.getElementById('joinModal'));
+        modal.hide();
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
